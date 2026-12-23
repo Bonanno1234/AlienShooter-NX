@@ -1,5 +1,3 @@
-<img width="1280" height="720" alt="2026122311292400" src="https://github.com/user-attachments/assets/73ad3696-045c-4ef8-ba11-f34cc902c6cf" />
-<img width="1280" height="720" alt="2026122311291700" src="https://github.com/user-attachments/assets/babad35f-f763-4bc4-a36f-31fcaeb5d819" />
 <img width="1280" height="720" alt="2026122311134500" src="https://github.com/user-attachments/assets/0ae1b2fa-bc9e-40b6-b23c-42b551ee4484" />
 # Alien Shooter NX (Nintendo Switch Port)
 
@@ -10,7 +8,8 @@ Ported & optimized for real Nintendo Switch hardware by **Bonano**.
 > **Important Legal Notice:** This repository contains **only** the open-source engine port, Switch-specific fixes, and build scripts. **No copyrighted game assets, music, maps, or Nintendo keys are included.** You must supply the data files from your own legally owned PC/Steam copy of *Alien Shooter*.
 
 ---
-
+<img width="1280" height="720" alt="2026122311292400" src="https://github.com/user-attachments/assets/73ad3696-045c-4ef8-ba11-f34cc902c6cf" />
+<img width="1280" height="720" alt="2026122311291700" src="https://github.com/user-attachments/assets/babad35f-f763-4bc4-a36f-31fcaeb5d819" />
 ## Features
 
 - **Native 720p Gameplay (`1280×720`)**: Crisp 1:1 pixel-perfect rendering (`SDL_SCALEMODE_NEAREST`) during gameplay, with menus automatically scaled cleanly from `853×480` to full 720p height (`SDL_SCALEMODE_LINEAR`).
