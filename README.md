@@ -1,3 +1,6 @@
+<img width="1280" height="720" alt="2026122311292400" src="https://github.com/user-attachments/assets/73ad3696-045c-4ef8-ba11-f34cc902c6cf" />
+<img width="1280" height="720" alt="2026122311291700" src="https://github.com/user-attachments/assets/babad35f-f763-4bc4-a36f-31fcaeb5d819" />
+<img width="1280" height="720" alt="2026122311134500" src="https://github.com/user-attachments/assets/0ae1b2fa-bc9e-40b6-b23c-42b551ee4484" />
 # Alien Shooter NX (Nintendo Switch Port)
 
 Native Nintendo Switch port of **Alien Shooter (2003)** — including both official expansions (**Fight for Life / ADDON** and **The Experiment / ADDON2**) — built on [OpenGromada](https://github.com/siohaza/OpenGromada) (`portable` branch), [SDL3 for Switch](https://github.com/neomody77/sdl3-switch), `SDL3_mixer`, and `libnx` (`devkitA64`).
